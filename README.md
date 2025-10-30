@@ -29,7 +29,7 @@ This project allows users to convert written text into natural-sounding speech w
    ```bash
    git clone [repository-url]
    cd Text-to-Speech-converter
-````
+   ```
 
 2. **Open the app**
 
@@ -40,7 +40,7 @@ This project allows users to convert written text into natural-sounding speech w
    * Type any text into the input area.
    * Click the **Speak** button to hear the speech output.
 
----
+   ---
 
 ## 📁 Project Structure
 
